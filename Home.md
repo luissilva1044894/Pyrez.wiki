@@ -1,5 +1,7 @@
 # Welcome to the Pyrez wiki!
 
+![Hi-Rez Studios](https://web2.hirez.com/hirez-studios//wp-content/uploads/2015/12/Hi_Rez_Logo.png)
+
 **PyRez** is an open-source Python-based wrapper for [Hi-Rez](http://www.hirezstudios.com "Hi-Rez Studios") API that supports *[Paladins](https://www.paladins.com "Paladins Game")*, *[Realm Royale](https://github.com/apugh/realm-api-proposal/wiki "Realm Royale API Documentation")* and *[Smite](https://www.smitegame.com "Smite Game")*.
 
 # Contributing
